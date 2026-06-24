@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Highscore | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:white;
+overflow-x:hidden;
+}
+
+:root{
+--primary:#22d3ee;
+--card:#1e293b;
+--text:#cbd5e1;
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(15,23,42,.85);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+.logo{
+font-size:1.5rem;
+font-weight:700;
+color:var(--primary);
+}
+
+nav ul{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+transition:.3s;
+}
+
+nav a:hover{
+color:var(--primary);
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+padding:120px 8%;
+}
+
+.hero-content{
+max-width:800px;
+text-align:center;
+}
+
+.hero h1{
+font-size:4rem;
+margin-bottom:10px;
+}
+
+.hero h1 span{
+color:var(--primary);
+}
+
+.hero p{
+color:var(--text);
+font-size:1.1rem;
+margin:20px 0;
+}
+
+.btn{
+display:inline-block;
+padding:12px 30px;
+background:var(--primary);
+color:#000;
+font-weight:600;
+border-radius:30px;
+text-decoration:none;
+margin-top:20px;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+}
+
+section{
+padding:100px 8%;
+}
+
+.section-title{
+font-size:2.5rem;
+text-align:center;
+margin-bottom:50px;
+}
+
+.about{
+max-width:900px;
+margin:auto;
+text-align:center;
+color:var(--text);
+line-height:1.8;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:var(--card);
+padding:25px;
+border-radius:15px;
+transition:.4s;
+border:1px solid rgba(255,255,255,.05);
+}
+
+.card:hover{
+transform:translateY(-8px);
+border-color:var(--primary);
+}
+
+.card h3{
+margin-bottom:15px;
+color:var(--primary);
+}
+
+.card p{
+color:var(--text);
+}
+
+.skills-list{
+display:flex;
+flex-wrap:wrap;
+gap:12px;
+justify-content:center;
+}
+
+.skill{
+background:var(--card);
+padding:10px 18px;
+border-radius:25px;
+border:1px solid rgba(255,255,255,.08);
+}
+
+.contact{
+text-align:center;
+}
+
+.contact p{
+margin:10px 0;
+color:var(--text);
+}
+
+footer{
+text-align:center;
+padding:25px;
+border-top:1px solid rgba(255,255,255,.05);
+color:var(--text);
+}
+
+.hidden{
+opacity:0;
+transform:translateY(40px);
+transition:all .8s ease;
+}
+
+.show{
+opacity:1;
+transform:translateY(0);
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:2.5rem;
+}
+
+nav ul{
+display:none;
+}
+
+.section-title{
+font-size:2rem;
+}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">HIGHSCORE</div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+<div class="hero-content">
+<h1>Hello, I'm <span>Highscore</span></h1>
+
+<p>
+Estate Management Student, Researcher, and Web3 Content Creator passionate about combining academic excellence with emerging technologies.
+</p>
+
+<a href="#projects" class="btn">View My Work</a>
+</div>
+</section>
+
+<section id="about" class="hidden">
+<h2 class="section-title">About Me</h2>
+
+<div class="about">
+<p>
+I am an Estate Management and Valuation student at The Federal Polytechnic, Bida, with strong interests in financial analysis, academic research, blockchain technology, and digital content creation.
+</p>
+
+<br>
+
+<p>
+My experience spans research projects, Web3 campaigns, DAO grant contests, social media engagement, and content strategy. I enjoy creating valuable content while continuously learning new technologies and opportunities in the digital economy.
+</p>
+</div>
+</section>
+
+<section id="skills" class="hidden">
+<h2 class="section-title">Skills</h2>
+
+<div class="skills-list">
+
+<div class="skill">Estate Management</div>
+<div class="skill">Property Valuation</div>
+<div class="skill">Research Methodology</div>
+<div class="skill">Financial Analysis</div>
+<div class="skill">SPSS</div>
+<div class="skill">Excel</div>
+<div class="skill">Web3 Research</div>
+<div class="skill">Content Writing</div>
+<div class="skill">Twitter/X Threads</div>
+<div class="skill">Community Engagement</div>
+<div class="skill">Canva</div>
+<div class="skill">AI Tools</div>
+
+</div>
+</section>
+
+<section id="projects" class="hidden">
+<h2 class="section-title">Featured Projects</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Financial Performance Research</h3>
+<p>
+Conducted a comprehensive study on Firms Attributes and Financial Performance of Listed Consumer Goods Manufacturing Companies in Nigeria.
+</p>
+</div>
+
+<div class="card">
+<h3>Eternum Web3 Grant Contest</h3>
+<p>
+Produced educational and engagement-driven content explaining the Eternum blockchain gaming ecosystem.
+</p>
+</div>
+
+<div class="card">
+<h3>LayerBankFi Campaign</h3>
+<p>
+Created social media content designed to improve visibility, engagement, and community participation.
+</p>
+</div>
+
+<div class="card">
+<h3>DAO Participation</h3>
+<p>
+Contributed to blockchain communities through content creation, awareness campaigns, and community engagement initiatives.
+</p>
+</div>
+
+</div>
+</section>
+
+<section id="contact" class="hidden">
+<h2 class="section-title">Contact</h2>
+
+<div class="contact">
+
+<p>📍 Nigeria</p>
+
+<p>📧 your-email@example.com</p>
+
+<p>🐦 @yourXhandle</p>
+
+<p>
+Open to collaborations, Web3 opportunities, research projects, and content creation partnerships.
+</p>
+
+<a href="mailto:your-email@example.com" class="btn">
+Get In Touch
+</a>
+
+</div>
+</section>
+
+<footer>
+© 2026 Highscore Portfolio. All Rights Reserved.
+</footer>
+
+<script>
+
+const observer = new IntersectionObserver(entries => {
+entries.forEach(entry => {
+if(entry.isIntersecting){
+entry.target.classList.add('show');
+}
+});
+});
+
+document.querySelectorAll('.hidden').forEach(el => {
+observer.observe(el);
+});
+
+</script>
+
+</body>
+</html>
